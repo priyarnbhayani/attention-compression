@@ -1,10 +1,10 @@
 # Attention compression and quantization
 
-Explore how numerical precision and compressed attention affect model outputs under feedback. The research code includes numerical checks and examples.
+I started with two identical keys and rounded each one separately. I then used earlier outputs to choose the next query. The error grew larger than the estimate I would have used if I’d chosen the query in advance.
 
 Use a separate Python environment and install dependencies with `python -m pip install -r requirements.txt`.
 
-This source selection excludes the original data, credentials and model weights. Some experiments require additional local inputs.
+The [demo](run_demo.py) creates both keys from scratch and runs on a CPU. It needs no training data or model download.
 
 ## Feedback experiment
 
